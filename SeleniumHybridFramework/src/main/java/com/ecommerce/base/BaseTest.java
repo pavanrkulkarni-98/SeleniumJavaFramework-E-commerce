@@ -26,7 +26,7 @@ public class BaseTest {
         try {
             DriverManager.unload();
         } catch (Exception e) {
-            System.err.println("Failed to clean up WebDriver: " + e.getMessage());
+            System.err.println("Failed to clean up WebDriver: " + e.getMessage(e));
         }
     }
 }
